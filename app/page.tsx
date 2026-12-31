@@ -1,3 +1,4 @@
+import { assetPath } from "./paths";
 import {
   ArrowUpRight,
   ArrowDown,
@@ -68,7 +69,7 @@ export default function Home() {
               </a>
               <a
                 className="btn"
-                href="/resume.pdf"
+                href={assetPath("/resume.pdf")}
                 download="Muhammed-Munavvir-C.pdf"
               >
                 Download Resume <Download />
@@ -92,7 +93,7 @@ export default function Home() {
           className="rounded-xl"
           width={530}
           height={530}
-          src="/portrait.jpeg"
+          src={assetPath("/portrait.jpeg")}
           alt="Muhammed Munavvir C"
         />
         <Reveal>
@@ -120,7 +121,7 @@ export default function Home() {
         </Reveal>
         <div className="projects">
           {projects.map((p, i) => (
-            <a key={p.slug} href={"/work/" + p.slug}>
+            <a key={p.slug} href={assetPath(`/work/${p.slug}/`)}>
               <Preview src={p.image} title={p.title} />
               <small>Project 0{i + 1} / Concept mockup</small>
               <h3>{p.title}</h3>

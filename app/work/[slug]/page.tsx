@@ -1,3 +1,4 @@
+import { assetPath } from "../../paths";
 import { projects } from "../../data";
 import { notFound } from "next/navigation";
 import Image from "next/image";
@@ -19,7 +20,7 @@ export default async function Study({ params }: Props) {
   if (!p) notFound();
   return (
     <article>
-      <a href="/#work">← Selected Works</a>
+      <a href={assetPath("/#work")}>← Selected Works</a>
       <h1>{p.title}</h1>
       <p>{p.overview}</p>
       {p.status}
@@ -82,7 +83,7 @@ export default async function Study({ params }: Props) {
           </button>
         ) : null}
         {p.demo && <a href={p.demo}>Demo ↗ </a>}
-        <a href="/#work">← All projects</a>
+        <a href={assetPath("/#work")}>← All projects</a>
       </div>
     </article>
   );

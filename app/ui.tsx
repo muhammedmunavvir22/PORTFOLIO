@@ -1,4 +1,5 @@
 "use client";
+import { assetPath } from "./paths";
 import { useEffect, useState, useRef } from "react";
 import Lenis from "lenis";
 import {
@@ -36,7 +37,11 @@ export function Header() {
       }}
     >
       <div className="wrap flex items-center justify-between">
-        <a href="/#home" className="logo" onClick={() => set(false)}>
+        <a
+          href={assetPath("/#home")}
+          className="logo"
+          onClick={() => set(false)}
+        >
           MMC
         </a>
         <nav className={open ? "open" : ""}>
@@ -44,14 +49,18 @@ export function Header() {
             <a
               key={n}
               className={active === n.toLowerCase() ? "active" : ""}
-              href={"/#" + n.toLowerCase()}
+              href={assetPath("/#" + n.toLowerCase())}
               onClick={() => set(false)}
             >
               {n}
             </a>
           ))}
         </nav>
-        <a className="btn dark" href="/#contact" onClick={() => set(false)}>
+        <a
+          className="btn dark"
+          href={assetPath("/#contact")}
+          onClick={() => set(false)}
+        >
           Let’s Talk <ArrowUpRight />
         </a>
         <button

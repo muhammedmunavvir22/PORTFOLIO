@@ -1,3 +1,4 @@
+import { assetPath } from "./paths";
 export const email = "muhammedmunavvir22@gmail.com";
 export const education = {
   college: "",
@@ -58,7 +59,7 @@ export const projects = [
     slug: "forecasting",
     title: "Cryptocurrency Price Prediction",
     tags: "Machine Learning / Data Science / Predictive Analytics",
-    image: "/1.png",
+    image: assetPath("/1.png"),
     github: "",
     demo: "",
     status: "",
@@ -84,7 +85,7 @@ export const projects = [
     slug: "uber-ride-cancellation",
     title: "Uber Ride Cancellation Prediction",
     tags: "Machine Learning / Data Science / Predictive Analytics",
-    image: "/uber.png",
+    image: assetPath("/uber.png"),
     github: "", // Add the repository URL here to enable the button.
     demo: "",
     status: "",
