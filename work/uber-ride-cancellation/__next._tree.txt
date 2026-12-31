@@ -1,5 +1,5 @@
-:HL["/PORTFOLIO/_next/static/css/dc00caab19cb2780.css","style"]
+:HL["/PORTFOLIO/_next/static/css/b30471f7937a6b3e.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"uber-ride-cancellation","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":262240,"c":"$Q2"}]]
-0:{"b":"nu6vY3hCTs22Tyi_k5SEs","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"XfEwYdtrMqls3o-0BZI8i","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
